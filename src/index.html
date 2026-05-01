@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Card Validator Widget</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background-color: #f4f4f9;
+        margin: 0;
+      }
+      .container {
+        background: white;
+        padding: 2rem;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        width: 100%;
+        max-width: 450px;
+      }
+      h2 {
+        margin-top: 0;
+        color: #333;
+      }
+      label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: bold;
+        color: #555;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2>Оплата картой</h2>
+      <form id="payment-form">
+        <label for="card-number-input">Номер карты</label>
+        <input
+          type="text"
+          id="card-number-input"
+          placeholder="0000 0000 0000 0000"
+          autocomplete="cc-number"
+          maxlength="23"
+        />
+        <div
+          id="validation-message"
+          style="margin-top: 10px; font-size: 0.9em"
+        ></div>
+
+        <button
+          type="submit"
+          style="
+            margin-top: 20px;
+            width: 100%;
+            padding: 10px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+          "
+        >
+          Оплатить
+        </button>
+      </form>
+    </div>
+  </body>
+</html>
